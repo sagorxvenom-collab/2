@@ -1,0 +1,14 @@
+[
+  {
+    "id": "0d7f1ca8-743f-4f5d-9669-3cbcc611022b",
+    "email": "sagor.x.venom@gmail.com",
+    "passwordHash": "$2a$10$SQImyVdFGOoIit5snT8iV.mXAuncP2DfrXl57PFnlp.YrfWgckqpe",
+    "createdAt": "2026-01-05T16:01:37.919Z"
+  },
+  {
+    "id": "e522f2bf-73d6-4e7b-915e-44fbc4cfe0bd",
+    "email": "shohid.acmeai@gmail.com",
+    "passwordHash": "$2a$10$7EYWGKLQ/8JfcSvZ/iSYGeq/zXERi3ZOxYTmRHUBBvcfvs8TAgZ.u",
+    "createdAt": "2026-01-05T16:09:48.646Z"
+  }
+]
